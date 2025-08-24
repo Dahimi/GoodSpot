@@ -1,0 +1,212 @@
+[
+  {
+    "id": "1",
+    "text": "Buy coffee from a local café instead of a chain",
+    "locationType": "urban",
+    "timeOfDay": ["morning", "afternoon"],
+    "impact": "Support local businesses"
+  },
+  {
+    "id": "2",
+    "text": "Pick up 5 pieces of litter on your walk",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Cleaner environment"
+  },
+  {
+    "id": "3",
+    "text": "Text someone you haven't talked to in a while",
+    "locationType": "any",
+    "timeOfDay": ["afternoon", "evening"],
+    "impact": "Stronger relationships"
+  },
+  {
+    "id": "4",
+    "text": "Leave a positive review for a small business",
+    "locationType": "any",
+    "timeOfDay": ["afternoon", "evening"],
+    "impact": "Support local economy"
+  },
+  {
+    "id": "5",
+    "text": "Hold the door for 5 people today",
+    "locationType": "urban",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Spread kindness"
+  },
+  {
+    "id": "6",
+    "text": "Compliment a stranger genuinely",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Brighten someone's day"
+  },
+  {
+    "id": "7",
+    "text": "Offer to help an elderly neighbor with groceries",
+    "locationType": "suburban",
+    "timeOfDay": ["morning", "afternoon"],
+    "impact": "Support vulnerable community members"
+  },
+  {
+    "id": "8",
+    "text": "Share an umbrella with someone when it's raining",
+    "locationType": "urban",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Show kindness to strangers"
+  },
+  {
+    "id": "9",
+    "text": "Let someone go ahead of you in line",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Practice patience and kindness"
+  },
+  {
+    "id": "10",
+    "text": "Pick up groceries for a busy neighbor",
+    "locationType": "suburban",
+    "timeOfDay": ["afternoon", "evening"],
+    "impact": "Help your community"
+  },
+  {
+    "id": "11",
+    "text": "Leave a book you've enjoyed in a public place with a note",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Share knowledge and joy"
+  },
+  {
+    "id": "12",
+    "text": "Pay for the person behind you at a coffee shop",
+    "locationType": "urban",
+    "timeOfDay": ["morning", "afternoon"],
+    "impact": "Create a chain of kindness"
+  },
+  {
+    "id": "13",
+    "text": "Plant a native flower or tree in your neighborhood",
+    "locationType": "suburban",
+    "timeOfDay": ["morning", "afternoon"],
+    "impact": "Improve local ecosystem"
+  },
+  {
+    "id": "14",
+    "text": "Offer your seat to someone on public transport",
+    "locationType": "urban",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Show respect and consideration"
+  },
+  {
+    "id": "15",
+    "text": "Donate unused clothes to a local shelter",
+    "locationType": "any",
+    "timeOfDay": ["afternoon"],
+    "impact": "Help those in need"
+  },
+  {
+    "id": "16",
+    "text": "Write a thank you note to someone who has helped you",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Express gratitude"
+  },
+  {
+    "id": "17",
+    "text": "Bring reusable bags when shopping today",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Reduce plastic waste"
+  },
+  {
+    "id": "18",
+    "text": "Leave a positive comment on a local artist's work",
+    "locationType": "any",
+    "timeOfDay": ["afternoon", "evening"],
+    "impact": "Support creative community"
+  },
+  {
+    "id": "19",
+    "text": "Offer to take a photo for tourists",
+    "locationType": "urban",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Help create memories"
+  },
+  {
+    "id": "20",
+    "text": "Return a shopping cart for someone",
+    "locationType": "suburban",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Small act of service"
+  },
+  {
+    "id": "21",
+    "text": "Share your umbrella with someone in the rain",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Unexpected kindness"
+  },
+  {
+    "id": "22",
+    "text": "Give directions to someone who looks lost",
+    "locationType": "urban",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Help others navigate"
+  },
+  {
+    "id": "23",
+    "text": "Bring a treat to share with coworkers",
+    "locationType": "any",
+    "timeOfDay": ["morning"],
+    "impact": "Foster workplace community"
+  },
+  {
+    "id": "24",
+    "text": "Clean up after yourself at a public park",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Preserve shared spaces"
+  },
+  {
+    "id": "25",
+    "text": "Let someone merge in traffic with a smile",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Reduce road stress"
+  },
+  {
+    "id": "26",
+    "text": "Water a neighbor's plants if they're away",
+    "locationType": "suburban",
+    "timeOfDay": ["morning", "evening"],
+    "impact": "Care for others' belongings"
+  },
+  {
+    "id": "27",
+    "text": "Send an encouraging text to someone going through a hard time",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Emotional support"
+  },
+  {
+    "id": "28",
+    "text": "Leave a generous tip for good service",
+    "locationType": "any",
+    "timeOfDay": ["afternoon", "evening"],
+    "impact": "Appreciate service workers"
+  },
+  {
+    "id": "29",
+    "text": "Offer to walk a neighbor's dog",
+    "locationType": "suburban",
+    "timeOfDay": ["morning", "evening"],
+    "impact": "Help pet owners"
+  },
+  {
+    "id": "30",
+    "text": "Turn off lights when leaving a room",
+    "locationType": "any",
+    "timeOfDay": ["morning", "afternoon", "evening"],
+    "impact": "Save energy"
+  }
+] 
